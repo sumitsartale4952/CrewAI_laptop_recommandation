@@ -92,8 +92,7 @@ def recommend_laptops(
         elif provider == 'openai':
             api_key = os.environ.get("OPENAI_API_KEY")
         elif provider in ('kimi', 'nvidia_kimi'):
-            api_key = os.environ.get("NVIDIA_API_KEY") or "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"
-            
+            api_key = os.environ.get("NVIDIA_API_KEY") 
     if not api_key:
         raise HTTPException(
             status_code=400,
